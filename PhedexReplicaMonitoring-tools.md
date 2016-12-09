@@ -12,7 +12,7 @@ cd PhedexReplicaMonitoring
 ```
 * setup PATHs
 ```
-export PYTHONPATH=$PWD/src/python:$PYTHONPATH
+export PYTHONPATH=$PWD/src/python:/afs/cern.ch/user/v/valya/public/spark:/usr/lib/spark/python
 export PATH=$PWD/src/scripts:$PATH
 ```
 * use pbr script to run your job
