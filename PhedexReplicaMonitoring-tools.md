@@ -14,6 +14,7 @@ cd PhedexReplicaMonitoring
 ```
 export PYTHONPATH=$PWD/src/python:/afs/cern.ch/user/v/valya/public/spark:/usr/lib/spark/python
 export PATH=$PWD/src/scripts:$PATH
+export PBR_DATA=$PWD/data
 export SPARK_CSV_ASSEMBLY_JAR=/afs/cern.ch/user/v/valya/public/spark/spark-csv-assembly-1.4.0.jar
 export ES_HADOOP_JAR=/afs/cern.ch/user/v/valya/public/spark/elasticsearch-hadoop-2.3.2.jar
 ```
